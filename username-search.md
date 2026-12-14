@@ -27,6 +27,14 @@ WhatsMyName
 * Type: Open-source project and data resource.
 * Best for: Identifying websites where a username may have a public profile.
 
+UserSearch
+
+* Website: https://usersearch.com/
+* Purpose: Research usernames, email addresses and phone numbers across public and premium data in one platform.
+* Type: Commercial web platform with some free username searches.
+* Best for: Following up username leads alongside email and phone research.
+* Access: Some username searches need no account; full access requires an account, and premium data is paid.
+
 Search Engine Techniques
 
 Try searching for an exact username:
